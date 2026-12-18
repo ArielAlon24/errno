@@ -1,5 +1,7 @@
 # errno
 
+[![CI](https://github.com/ArielAlon24/errno/actions/workflows/ci.yml/badge.svg)](https://github.com/ArielAlon24/errno/actions/workflows/ci.yml)
+
 Decode Linux error numbers on Python 3.10 or newer. Install the local
 distribution with `pip install .`. Import `linux_errno` because Python reserves
 `errno` for its built-in module.
