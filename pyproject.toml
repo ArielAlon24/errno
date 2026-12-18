@@ -1,0 +1,23 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "errno"
+version = "0.1.0"
+description = "Decode Linux errno numbers by architecture and kernel release"
+requires-python = ">=3.10"
+readme = "README.md"
+
+[tool.hatch.build.targets.wheel]
+packages = ["linux_errno"]
+
+[dependency-groups]
+dev = ["pytest>=9.1.1", "ruff>=0.17.7", "ty>=1.4.0"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.uv.dependency-groups]
+dev = {requires-python = ">=3.11"}
+
